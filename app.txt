@@ -1,1 +1,1 @@
-application is healthy
+Application status: Healthy
