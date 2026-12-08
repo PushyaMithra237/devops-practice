@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Application status: Healthy
+=======
+Application status
+>>>>>>> main
