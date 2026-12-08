@@ -1,1 +1,1 @@
-Application status: maintenance
+application is healthy
